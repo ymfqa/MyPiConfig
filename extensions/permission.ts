@@ -39,7 +39,7 @@ export default function (pi: ExtensionAPI) {
                 if (choice !== "允许") {
                     if (choice === "拒绝并且说明理由") {
                         const reason = await ctx.ui.input("请输入理由");
-                        return { block: true, reason: reason };
+                        return { block: true, reason: reason+",修改未生效" };
                     }
                     return { block: true, reason: "用户取消" };
                 }
